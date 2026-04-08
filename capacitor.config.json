@@ -1,0 +1,10 @@
+{
+  "appId": "com.example.app",
+  "appName": "firebase-security",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    }
+  }
+}
